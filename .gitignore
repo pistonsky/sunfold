@@ -12,3 +12,11 @@ Local.xcconfig
 *.p8
 *.ipa
 *.xcarchive/
+
+.bundle/
+vendor/bundle/
+fastlane/report.xml
+fastlane/README.md
+fastlane/.env*
+.env*
+*.dSYM.zip

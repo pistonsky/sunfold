@@ -70,3 +70,43 @@ To reproduce the README comparison, use the following launch arguments in a Debu
 - Deny location access, choose a preset, then allow a fresh fix. Check Tromsø in both seasons.
 - On Watch, check cold launch without the phone, Crown feedback at each anchor, dim and wake, background reset, local override, and a complication tap during preview.
 - Compare two rectangular complication captures several minutes apart within one live hour. Verify progress, tint, and privacy redaction on hardware.
+
+## TestFlight releases
+
+Use a Mac with Xcode, Ruby 3.3.12 and Bundler 2.5.22. Sign in to Xcode with a developer account that can upload Sunfold builds. Configure the signing team in `Local.xcconfig` as described above. The release helper uses the pinned RVM Ruby when installed, otherwise it uses your shell's Ruby. It installs the locked gems under `vendor/bundle` on first use.
+
+| Command | Result |
+| --- | --- |
+| `./release.sh verify` | Run SolarClockKit tests |
+| `./release.sh archive` | Run tests, build a signed Release archive and verify the signature, Watch app and widget executables |
+| `./release.sh beta` | Run the archive lane and upload the result to App Store Connect for TestFlight |
+
+Run **one** command from the repository root. Each archive gets a new folder in `DerivedData/Releases`. The beta lane builds the current working tree, including uncommitted changes. Check `git status` before releasing.
+
+The [Fastfile](../fastlane/Fastfile) uses Xcode automatic provisioning and limits uploads to `dev.pistonsky.sunfold`. The [export settings](../fastlane/TestFlight.plist) let Xcode manage build numbers during upload. Check the final number and processing status in [App Store Connect](https://appstoreconnect.apple.com/). Uploading does not submit the app for App Review or configure tester groups.
+
+If an upload is interrupted, check App Store Connect before retrying to avoid duplicate builds. Keep signing keys, profiles, and account credentials outside Git.
+
+### Release tags on GitHub
+
+[Sunfold TestFlight](https://github.com/pistonsky/sunfold/actions/workflows/testflight.yml) runs on the dedicated `sunfold-release-mac` runner. **Run workflow** on `main` tests signing and archiving without uploading. A newly pushed version tag runs `./release.sh beta`. Ordinary pushes, pull requests, tag updates and deletions do not release builds.
+
+1. Merge reviewed changes into `main`. Set the marketing version consistently across the four app and extension targets. Tags identify the release but do not rewrite Xcode versions.
+2. Verify that the Mac is awake, the runner is online, and the Xcode signing account is available.
+3. Tag the reviewed commit on `main`. For example, these commands **start a TestFlight upload** for the first beta of version 1.0.1.
+
+   ```sh
+   git fetch origin main
+   git tag -a v1.0.1-beta.1 origin/main -m "Sunfold 1.0.1 beta 1"
+   git push origin refs/tags/v1.0.1-beta.1
+   ```
+
+Use a new tag for each build. Accepted examples include `v1.0`, `v1.0.1` and `v1.0-beta.4`. The tagged commit must be reachable from `main`. Check the run summary and App Store Connect before rerunning a failed upload.
+
+### Runner maintenance
+
+The runner needs Xcode, a signed-in developer account, the pinned Ruby and Bundler, and a private `~/.config/sunfold/Local.xcconfig` with the release team. Full build logs stay in `~/Library/Logs/Sunfold/<run-id>-<attempt>.log`. The next checkout cleans the workspace, including its archives.
+
+Use a repository-scoped runner with no default labels. Install [the job guard](../fastlane/runner-guard.sh) **outside the checkout** and set `ACTIONS_RUNNER_HOOK_JOB_STARTED` to its absolute path in the runner's `.env`. Update the installed copy separately when changing the guard. Set `SUNFOLD_BUNDLE_PATH` to a private directory outside the checkout to reuse gems. Restart the runner after configuration changes.
+
+A runner executes code as its macOS user. Prefer a dedicated release account or machine. Require approval for every external fork workflow, never approve untrusted code on this runner, and review changes to workflows, build scripts and dependencies before merging or tagging. A label and a hook do not isolate a runner from malicious code.

@@ -69,4 +69,4 @@ Open [Sunfold.xcodeproj](Sunfold.xcodeproj) in Xcode and run the **Sunfold** or 
 swift test --package-path Packages/SolarClockKit
 ```
 
-[Device signing, simulator captures, and testing](docs/Development.md) · [MIT license](LICENSE)
+[Device signing, simulator captures, testing, and TestFlight releases](docs/Development.md) · [MIT license](LICENSE)

@@ -1,0 +1,47 @@
+require "tmpdir"
+
+default_platform(:ios)
+skip_docs
+
+platform :ios do
+  desc "Run the offline solar calculation tests"
+  lane :verify do
+    sh("swift", "test", "--package-path", "../Packages/SolarClockKit")
+  end
+
+  desc "Test and create a signed Release archive without uploading"
+  lane :archive do
+    verify
+    root = File.expand_path("..", Dir.pwd)
+    output = File.join(root, "DerivedData", "Releases")
+    FileUtils.mkdir_p(output)
+    run = Dir.mktmpdir("Sunfold-", output)
+    path = File.join(run, "Sunfold.xcarchive")
+    sh("xcodebuild", "-project", File.join(root, "Sunfold.xcodeproj"),
+       "-scheme", "Sunfold", "-configuration", "Release",
+       "-destination", "generic/platform=iOS", "-archivePath", path,
+       "-allowProvisioningUpdates", "archive")
+    app = File.join(path, "Products/Applications/Sunfold.app")
+    sh("codesign", "--verify", "--deep", "--strict", app)
+    watch = File.join(app, "Watch/SunfoldWatch.app")
+    [File.join(app, "PlugIns/SunfoldPhoneWidget.appex/SunfoldPhoneWidget"),
+     File.join(watch, "SunfoldWatch"),
+     File.join(watch, "PlugIns/SunfoldWidget.appex/SunfoldWidget")].each do |binary|
+      UI.user_error!("Missing executable: #{binary}") unless File.executable?(binary)
+    end
+    UI.success("Verified #{path}")
+    path
+  end
+
+  desc "Test, archive and upload to TestFlight using the Xcode account"
+  lane :beta do
+    path = archive
+    identifier = sh("plutil", "-extract", "ApplicationProperties.CFBundleIdentifier",
+                    "raw", File.join(path, "Info.plist")).strip
+    UI.user_error!("Unexpected app: #{identifier}") unless identifier == "dev.pistonsky.sunfold"
+    sh("xcodebuild", "-exportArchive", "-archivePath", path,
+       "-exportPath", File.join(File.dirname(path), "Upload"),
+       "-exportOptionsPlist", File.expand_path("TestFlight.plist"),
+       "-allowProvisioningUpdates")
+  end
+end
