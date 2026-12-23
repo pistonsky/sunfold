@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Local.xcconfig
+
+/CODEX_HANDOFF.md
+*.p12
+*.mobileprovision
+*.p8
+*.ipa
+*.xcarchive/

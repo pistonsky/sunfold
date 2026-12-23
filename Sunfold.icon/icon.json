@@ -1,0 +1,141 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "display-p3:0.14118,0.23922,0.43922,1.00000",
+      "srgb:0.05364,0.11149,0.25976,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "Orbiting Sun.svg",
+          "name" : "Orbiting Sun",
+          "position" : {
+            "scale" : 1.3,
+            "translation-in-points" : [
+              278,
+              -272
+            ]
+          }
+        }
+      ],
+      "name" : "Orbiting Sun",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "Sunfold Upper Arc.svg",
+          "name" : "Sunfold Upper Arc"
+        },
+        {
+          "image-name" : "Sunfold Sun.svg",
+          "name" : "Sunfold Sun"
+        },
+        {
+          "image-name" : "Sunfold Lower Arc.svg",
+          "name" : "Sunfold Lower Arc"
+        },
+        {
+          "image-name" : "Sunfold Bars.svg",
+          "name" : "Sunfold Bars"
+        }
+      ],
+      "name" : "Refined Mark",
+      "position" : {
+        "scale" : 1.3,
+        "translation-in-points" : [
+          0,
+          0
+        ]
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "hidden" : true,
+          "image-name" : "Sunfold Icon.svg",
+          "name" : "Sunfold Icon",
+          "position" : {
+            "scale" : 1.3,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "hidden" : true,
+          "image-name" : "Sunfold Mark.svg",
+          "name" : "Sunfold Mark",
+          "position" : {
+            "scale" : 1.3,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "hidden" : true,
+      "layers" : [
+        {
+          "image-name" : "Sunfold Night.png",
+          "name" : "Sunfold Night"
+        },
+        {
+          "image-name" : "Sunfold Day.png",
+          "name" : "Sunfold Day"
+        }
+      ],
+      "position" : {
+        "scale" : 1.1,
+        "translation-in-points" : [
+          0,
+          0
+        ]
+      },
+      "shadow" : {
+        "kind" : "layer-color",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

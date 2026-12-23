@@ -1,0 +1,3 @@
+SUNFOLD_ID = dev.pistonsky.sunfold
+SUNFOLD_GROUP = group.$(SUNFOLD_ID)
+#include? "Local.xcconfig"

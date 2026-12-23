@@ -1,0 +1,993 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04569A3E78DE9B6621A0A8D7 /* Watch.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2879529DE5887B6D555382D /* Watch.swift */; };
+		08EFDA197FD092420C3B1302 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED168FDB42EDE2EF285F3764 /* Assets.xcassets */; };
+		102189B1C5868F9074496D6D /* SolarClockKit in Frameworks */ = {isa = PBXBuildFile; productRef = 453BE644CCAC33A7C433348B /* SolarClockKit */; };
+		1212F05662272D2D27127258 /* SunfoldWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 9251A37449062D8762048565 /* SunfoldWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		166F59646C5D9C65ACA6570A /* SolarClockKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3F74C379A5CCF1AA6131B397 /* SolarClockKit */; };
+		17C47AFAA99C6CF164646BA1 /* Clock.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8410C20898EBF6F90EB928 /* Clock.swift */; };
+		26994F1E200011674E6E8FA8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0089A30FAA16C8244844A6E6 /* Foundation.framework */; };
+		2C0DAD4FDDD30B10769F19FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A2E6ACA4BE847A8307CA5C2 /* Assets.xcassets */; };
+		40C4C19EB403ED870D207DCA /* Phone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3679427A25FCD7A7848F35F2 /* Phone.swift */; };
+		4660C46E51313E2BF576028C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */; };
+		495D93F0E235806E4361407A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */; };
+		4D95EFF10ACCE2E873BAB5B0 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C347C8944CD63699BA1E3126 /* Localizable.xcstrings */; };
+		54B7960A7611B33664601F67 /* SolarClockKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E162CE7DDB098901D3BAF31 /* SolarClockKit */; };
+		5FB5A7EFDB1D4E46D1D9B752 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */; };
+		6C26F80C8066218AB530D306 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C347C8944CD63699BA1E3126 /* Localizable.xcstrings */; };
+		7E9785A5E8D9D3D8D7092ED3 /* SolarClockKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6A34943E63D9BF381BA84BFC /* SolarClockKit */; };
+		87463966462AE6FFD43CFA05 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C347C8944CD63699BA1E3126 /* Localizable.xcstrings */; };
+		8AF0A52441731792411F7DE3 /* Clock.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8410C20898EBF6F90EB928 /* Clock.swift */; };
+		8BE5A847262E8EE5FC63A35F /* Widget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A94223DB3ED51ABC9ED83B /* Widget.swift */; };
+		8E916834A38EAB4CA219160C /* SunfoldWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6B10925985524C66B74E4645 /* SunfoldWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		94223ABC8255A8BB2FE80889 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C347C8944CD63699BA1E3126 /* Localizable.xcstrings */; };
+		9CD4A511DDA9FC3EF1060178 /* Dial.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4677BF22040D56DAC188F33 /* Dial.swift */; };
+		A370900166263E87691E8C71 /* SunfoldPhoneWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 43B003417B3A1181226F1752 /* SunfoldPhoneWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A71325B524EEBE0A0A92FB7D /* Widget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A94223DB3ED51ABC9ED83B /* Widget.swift */; };
+		B54CC52C2A5ED8CBF2AF8141 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F874B5D70C4FA8F9CD70749 /* Store.swift */; };
+		B755F2D8411C8C266732D6F1 /* Clock.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8410C20898EBF6F90EB928 /* Clock.swift */; };
+		B7F797CEEF235D63951AB433 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F874B5D70C4FA8F9CD70749 /* Store.swift */; };
+		C527B8BFF4352B15C3E1D5D0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */; };
+		CB406D4DB89B2A52F99A0388 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F7730909F997B75D9DB8D156 /* InfoPlist.xcstrings */; };
+		D49957A230DB48C9F39E2D9F /* SunfoldUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50E0AD6ECDF76D26F51DA7E /* SunfoldUITests.swift */; };
+		F514694FE7A3B3BFA47BC875 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F7730909F997B75D9DB8D156 /* InfoPlist.xcstrings */; };
+		F94DB58630DA8D2D00015425 /* Sunfold.icon in Resources */ = {isa = PBXBuildFile; fileRef = F94DB58530DA8D2D00015425 /* Sunfold.icon */; };
+		F94DB58730DA8D2D00015425 /* Sunfold.icon in Resources */ = {isa = PBXBuildFile; fileRef = F94DB58530DA8D2D00015425 /* Sunfold.icon */; };
+		FEC8977C41E1A419AB31178F /* Clock.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8410C20898EBF6F90EB928 /* Clock.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3B2721C136EC126B52DFA241 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71A45AD093D0FA2399DC8972 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FBA8E074F141C448D36B2EC3;
+			remoteInfo = Sunfold;
+		};
+		722B684E814372C4EC61E97C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71A45AD093D0FA2399DC8972 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22E3FF0B59FBB41E7B7D1358;
+			remoteInfo = SunfoldWidget;
+		};
+		CE7AECA3A729BE63CDBAC2CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71A45AD093D0FA2399DC8972 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A658BD5CDA8A8AC76C001D4D;
+			remoteInfo = SunfoldPhoneWidget;
+		};
+		E9C50369AD59040C32DD88E4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71A45AD093D0FA2399DC8972 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 481F5106E3FA6DBF03899B2F;
+			remoteInfo = SunfoldWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		24D29095C76EE0EDD6635212 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A370900166263E87691E8C71 /* SunfoldPhoneWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8758F7348D1FBCC0E0D17584 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8E916834A38EAB4CA219160C /* SunfoldWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		888863EBCB97C75BB506C4D6 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				1212F05662272D2D27127258 /* SunfoldWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0089A30FAA16C8244844A6E6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		0787FBA9DBD84E17A12275F3 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = Widget/Info.plist; sourceTree = "<group>"; };
+		1A2E6ACA4BE847A8307CA5C2 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Phone/Assets.xcassets; sourceTree = "<group>"; };
+		219917E021F723D76BB969E6 /* Group.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = Group.entitlements; path = Shared/Group.entitlements; sourceTree = "<group>"; };
+		3679427A25FCD7A7848F35F2 /* Phone.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Phone.swift; path = Phone/Phone.swift; sourceTree = "<group>"; };
+		43B003417B3A1181226F1752 /* SunfoldPhoneWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SunfoldPhoneWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		62A94223DB3ED51ABC9ED83B /* Widget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Widget.swift; path = Widget/Widget.swift; sourceTree = "<group>"; };
+		68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Settings.xcconfig; sourceTree = "<group>"; };
+		694B56EDF8545983127B6035 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = Phone/Info.plist; sourceTree = "<group>"; };
+		6B10925985524C66B74E4645 /* SunfoldWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SunfoldWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Shared/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		8AD30B04694E08B19838AF0E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = Watch/Info.plist; sourceTree = "<group>"; };
+		8F874B5D70C4FA8F9CD70749 /* Store.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Store.swift; path = Apps/Store.swift; sourceTree = "<group>"; };
+		9251A37449062D8762048565 /* SunfoldWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunfoldWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADBBFE61BC7F9C4403896D02 /* Sunfold.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sunfold.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B50E0AD6ECDF76D26F51DA7E /* SunfoldUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SunfoldUITests.swift; path = UITests/SunfoldUITests.swift; sourceTree = "<group>"; };
+		C2879529DE5887B6D555382D /* Watch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Watch.swift; path = Watch/Watch.swift; sourceTree = "<group>"; };
+		C347C8944CD63699BA1E3126 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = Shared/Localizable.xcstrings; sourceTree = "<group>"; };
+		CA814F24596BC997B7FAC0A7 /* SunfoldUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SunfoldUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB8410C20898EBF6F90EB928 /* Clock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Clock.swift; path = Shared/Clock.swift; sourceTree = "<group>"; };
+		E4677BF22040D56DAC188F33 /* Dial.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Dial.swift; path = Phone/Dial.swift; sourceTree = "<group>"; };
+		ED168FDB42EDE2EF285F3764 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Watch/Assets.xcassets; sourceTree = "<group>"; };
+		F01F108BF55F940C78B4467D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS7.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		F7730909F997B75D9DB8D156 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = InfoPlist.xcstrings; path = Apps/InfoPlist.xcstrings; sourceTree = "<group>"; };
+		F94DB58430DA86E700015425 /* Sunfold.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sunfold.entitlements; sourceTree = "<group>"; };
+		F94DB58530DA8D2D00015425 /* Sunfold.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = Sunfold.icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		35BC22B7C7AED29A9EEBE1AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				102189B1C5868F9074496D6D /* SolarClockKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		58A51AA899CDDA7F097B3BCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26994F1E200011674E6E8FA8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6AF773198D66BFD932843DD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				166F59646C5D9C65ACA6570A /* SolarClockKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C781B239CA4BDE07786723E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E9785A5E8D9D3D8D7092ED3 /* SolarClockKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E15AF9165010B2147BA32BD2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54B7960A7611B33664601F67 /* SolarClockKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3E97E910C2771D835B13A864 = {
+			isa = PBXGroup;
+			children = (
+				F94DB58430DA86E700015425 /* Sunfold.entitlements */,
+				F94DB58530DA8D2D00015425 /* Sunfold.icon */,
+				872050861AD12F5BFBADAF62 /* Products */,
+				D9E04050DC907FC2FD10D40B /* Frameworks */,
+				68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */,
+				CB8410C20898EBF6F90EB928 /* Clock.swift */,
+				219917E021F723D76BB969E6 /* Group.entitlements */,
+				C347C8944CD63699BA1E3126 /* Localizable.xcstrings */,
+				8170276B575E5C1D0BF21FA7 /* PrivacyInfo.xcprivacy */,
+				1A2E6ACA4BE847A8307CA5C2 /* Assets.xcassets */,
+				E4677BF22040D56DAC188F33 /* Dial.swift */,
+				694B56EDF8545983127B6035 /* Info.plist */,
+				3679427A25FCD7A7848F35F2 /* Phone.swift */,
+				F7730909F997B75D9DB8D156 /* InfoPlist.xcstrings */,
+				8F874B5D70C4FA8F9CD70749 /* Store.swift */,
+				ED168FDB42EDE2EF285F3764 /* Assets.xcassets */,
+				8AD30B04694E08B19838AF0E /* Info.plist */,
+				C2879529DE5887B6D555382D /* Watch.swift */,
+				0787FBA9DBD84E17A12275F3 /* Info.plist */,
+				62A94223DB3ED51ABC9ED83B /* Widget.swift */,
+				B50E0AD6ECDF76D26F51DA7E /* SunfoldUITests.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		872050861AD12F5BFBADAF62 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ADBBFE61BC7F9C4403896D02 /* Sunfold.app */,
+				9251A37449062D8762048565 /* SunfoldWatch.app */,
+				6B10925985524C66B74E4645 /* SunfoldWidget.appex */,
+				CA814F24596BC997B7FAC0A7 /* SunfoldUITests.xctest */,
+				43B003417B3A1181226F1752 /* SunfoldPhoneWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B7115C79E05A50496200D7A /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				F01F108BF55F940C78B4467D /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		A0FB33DDDCC8ADD8D45BF664 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0089A30FAA16C8244844A6E6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		D9E04050DC907FC2FD10D40B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A0FB33DDDCC8ADD8D45BF664 /* iOS */,
+				8B7115C79E05A50496200D7A /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22E3FF0B59FBB41E7B7D1358 /* SunfoldWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFBA82DFF6C66EB179AD22EA /* Build configuration list for PBXNativeTarget "SunfoldWidget" */;
+			buildPhases = (
+				84F1904DA267C989C95D9706 /* Sources */,
+				35BC22B7C7AED29A9EEBE1AA /* Frameworks */,
+				B7EF0E49B5F833A7ABAC7851 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunfoldWidget;
+			packageProductDependencies = (
+				453BE644CCAC33A7C433348B /* SolarClockKit */,
+			);
+			productName = SunfoldWidget;
+			productReference = 6B10925985524C66B74E4645 /* SunfoldWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		47A06CD0119E0FC660082AC3 /* SunfoldUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29D5853E79291B2A86686F89 /* Build configuration list for PBXNativeTarget "SunfoldUITests" */;
+			buildPhases = (
+				B61F8A625724C28EB8CE50E3 /* Sources */,
+				58A51AA899CDDA7F097B3BCF /* Frameworks */,
+				CBAC725E1EF0E4533910F2FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BF8BDE27AC0A3A725CF0126 /* PBXTargetDependency */,
+			);
+			name = SunfoldUITests;
+			productName = SunfoldUITests;
+			productReference = CA814F24596BC997B7FAC0A7 /* SunfoldUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		481F5106E3FA6DBF03899B2F /* SunfoldWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2209F0FF7AC69F003F561BC1 /* Build configuration list for PBXNativeTarget "SunfoldWatch" */;
+			buildPhases = (
+				96059D171981CD996D4DFEFE /* Sources */,
+				6AF773198D66BFD932843DD8 /* Frameworks */,
+				819EBC6525EC5B0143F50D11 /* Resources */,
+				8758F7348D1FBCC0E0D17584 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B83AB5F69998A658429DDCFD /* PBXTargetDependency */,
+			);
+			name = SunfoldWatch;
+			packageProductDependencies = (
+				3F74C379A5CCF1AA6131B397 /* SolarClockKit */,
+			);
+			productName = SunfoldWatch;
+			productReference = 9251A37449062D8762048565 /* SunfoldWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A658BD5CDA8A8AC76C001D4D /* SunfoldPhoneWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E5EC9CC69B0C46C2B1048E6 /* Build configuration list for PBXNativeTarget "SunfoldPhoneWidget" */;
+			buildPhases = (
+				8E75217291030AC4BB82E4DD /* Sources */,
+				C781B239CA4BDE07786723E0 /* Frameworks */,
+				56E99749ACCA3EACA056D0DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunfoldPhoneWidget;
+			packageProductDependencies = (
+				6A34943E63D9BF381BA84BFC /* SolarClockKit */,
+			);
+			productName = SunfoldPhoneWidget;
+			productReference = 43B003417B3A1181226F1752 /* SunfoldPhoneWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FBA8E074F141C448D36B2EC3 /* Sunfold */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7204CAFADDCB3AF2FD258AD /* Build configuration list for PBXNativeTarget "Sunfold" */;
+			buildPhases = (
+				AD741C7FD326FD955E5ACE33 /* Sources */,
+				E15AF9165010B2147BA32BD2 /* Frameworks */,
+				69FD29F2DEED2A361BB24E88 /* Resources */,
+				888863EBCB97C75BB506C4D6 /* Embed Watch Content */,
+				24D29095C76EE0EDD6635212 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3894232CB0136E57DA8CFCCB /* PBXTargetDependency */,
+				F94F4F9663D48D53F9E35B70 /* PBXTargetDependency */,
+			);
+			name = Sunfold;
+			packageProductDependencies = (
+				7E162CE7DDB098901D3BAF31 /* SolarClockKit */,
+			);
+			productName = Sunfold;
+			productReference = ADBBFE61BC7F9C4403896D02 /* Sunfold.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71A45AD093D0FA2399DC8972 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 7B448E3EF5D3FFC207FD63EE /* Build configuration list for PBXProject "Sunfold" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				Base,
+			);
+			mainGroup = 3E97E910C2771D835B13A864;
+			packageReferences = (
+				E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */,
+			);
+			productRefGroup = 872050861AD12F5BFBADAF62 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FBA8E074F141C448D36B2EC3 /* Sunfold */,
+				481F5106E3FA6DBF03899B2F /* SunfoldWatch */,
+				22E3FF0B59FBB41E7B7D1358 /* SunfoldWidget */,
+				47A06CD0119E0FC660082AC3 /* SunfoldUITests */,
+				A658BD5CDA8A8AC76C001D4D /* SunfoldPhoneWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		56E99749ACCA3EACA056D0DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94223ABC8255A8BB2FE80889 /* Localizable.xcstrings in Resources */,
+				C527B8BFF4352B15C3E1D5D0 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69FD29F2DEED2A361BB24E88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87463966462AE6FFD43CFA05 /* Localizable.xcstrings in Resources */,
+				4660C46E51313E2BF576028C /* PrivacyInfo.xcprivacy in Resources */,
+				2C0DAD4FDDD30B10769F19FD /* Assets.xcassets in Resources */,
+				F94DB58730DA8D2D00015425 /* Sunfold.icon in Resources */,
+				F514694FE7A3B3BFA47BC875 /* InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		819EBC6525EC5B0143F50D11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D95EFF10ACCE2E873BAB5B0 /* Localizable.xcstrings in Resources */,
+				495D93F0E235806E4361407A /* PrivacyInfo.xcprivacy in Resources */,
+				08EFDA197FD092420C3B1302 /* Assets.xcassets in Resources */,
+				F94DB58630DA8D2D00015425 /* Sunfold.icon in Resources */,
+				CB406D4DB89B2A52F99A0388 /* InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7EF0E49B5F833A7ABAC7851 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C26F80C8066218AB530D306 /* Localizable.xcstrings in Resources */,
+				5FB5A7EFDB1D4E46D1D9B752 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBAC725E1EF0E4533910F2FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		84F1904DA267C989C95D9706 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AF0A52441731792411F7DE3 /* Clock.swift in Sources */,
+				A71325B524EEBE0A0A92FB7D /* Widget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E75217291030AC4BB82E4DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17C47AFAA99C6CF164646BA1 /* Clock.swift in Sources */,
+				8BE5A847262E8EE5FC63A35F /* Widget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96059D171981CD996D4DFEFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B755F2D8411C8C266732D6F1 /* Clock.swift in Sources */,
+				04569A3E78DE9B6621A0A8D7 /* Watch.swift in Sources */,
+				B54CC52C2A5ED8CBF2AF8141 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD741C7FD326FD955E5ACE33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEC8977C41E1A419AB31178F /* Clock.swift in Sources */,
+				9CD4A511DDA9FC3EF1060178 /* Dial.swift in Sources */,
+				40C4C19EB403ED870D207DCA /* Phone.swift in Sources */,
+				B7F797CEEF235D63951AB433 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B61F8A625724C28EB8CE50E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D49957A230DB48C9F39E2D9F /* SunfoldUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3894232CB0136E57DA8CFCCB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SunfoldWatch;
+			target = 481F5106E3FA6DBF03899B2F /* SunfoldWatch */;
+			targetProxy = E9C50369AD59040C32DD88E4 /* PBXContainerItemProxy */;
+		};
+		4BF8BDE27AC0A3A725CF0126 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Sunfold;
+			target = FBA8E074F141C448D36B2EC3 /* Sunfold */;
+			targetProxy = 3B2721C136EC126B52DFA241 /* PBXContainerItemProxy */;
+		};
+		B83AB5F69998A658429DDCFD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SunfoldWidget;
+			target = 22E3FF0B59FBB41E7B7D1358 /* SunfoldWidget */;
+			targetProxy = 722B684E814372C4EC61E97C /* PBXContainerItemProxy */;
+		};
+		F94F4F9663D48D53F9E35B70 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SunfoldPhoneWidget;
+			target = A658BD5CDA8A8AC76C001D4D /* SunfoldPhoneWidget */;
+			targetProxy = CE7AECA3A729BE63CDBAC2CA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3F567DFA26A8BFB7871E2A89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).uitests";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Sunfold;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3F9D7BC35549C2F54F7BFE53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sunfold;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Phone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		672E634436A3CF59AF053F52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sunfold;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).watchkitapp";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		72DFEE4CA7D433D8346959C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		763A05B833EDED49966966B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).watchkitapp.widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		B7DBDB5A62173DC304E9981C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sunfold;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).watchkitapp";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		C1C1E78DEC89B959BE13AE36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Sunfold;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Phone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CF107FA60742317064BA1385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).uitests";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Sunfold;
+			};
+			name = Debug;
+		};
+		D5FCE5C5406992610FEEE269 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D7204AFA792083817EB136FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 68E4C18E5AD9EE8620A9E7EB /* Settings.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Group.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUNFOLD_ID).watchkitapp.widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		F1A06E5F7389FB5DF05DF3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FC583D7FE25D93CAD437549E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2209F0FF7AC69F003F561BC1 /* Build configuration list for PBXNativeTarget "SunfoldWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7DBDB5A62173DC304E9981C /* Release */,
+				672E634436A3CF59AF053F52 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		29D5853E79291B2A86686F89 /* Build configuration list for PBXNativeTarget "SunfoldUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F567DFA26A8BFB7871E2A89 /* Release */,
+				CF107FA60742317064BA1385 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E5EC9CC69B0C46C2B1048E6 /* Build configuration list for PBXNativeTarget "SunfoldPhoneWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72DFEE4CA7D433D8346959C8 /* Release */,
+				D5FCE5C5406992610FEEE269 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7B448E3EF5D3FFC207FD63EE /* Build configuration list for PBXProject "Sunfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1A06E5F7389FB5DF05DF3FD /* Debug */,
+				FC583D7FE25D93CAD437549E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7204CAFADDCB3AF2FD258AD /* Build configuration list for PBXNativeTarget "Sunfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1C1E78DEC89B959BE13AE36 /* Release */,
+				3F9D7BC35549C2F54F7BFE53 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FFBA82DFF6C66EB179AD22EA /* Build configuration list for PBXNativeTarget "SunfoldWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7204AFA792083817EB136FB /* Release */,
+				763A05B833EDED49966966B6 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SolarClockKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3F74C379A5CCF1AA6131B397 /* SolarClockKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */;
+			productName = SolarClockKit;
+		};
+		453BE644CCAC33A7C433348B /* SolarClockKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */;
+			productName = SolarClockKit;
+		};
+		6A34943E63D9BF381BA84BFC /* SolarClockKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */;
+			productName = SolarClockKit;
+		};
+		7E162CE7DDB098901D3BAF31 /* SolarClockKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1E3B93BC31063C83ED31644 /* XCLocalSwiftPackageReference "SolarClockKit" */;
+			productName = SolarClockKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 71A45AD093D0FA2399DC8972 /* Project object */;
+}
