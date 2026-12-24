@@ -69,4 +69,16 @@ Open [Sunfold.xcodeproj](Sunfold.xcodeproj) in Xcode and run the **Sunfold** or 
 swift test --package-path Packages/SolarClockKit
 ```
 
+## Fastlane and TestFlight
+
+Run one command from the repository root. The helper installs the locked gems on first use. For direct commands, use the Ruby in `.ruby-version` and run `bundle config set --local path vendor/bundle` followed by `bundle install`. Signed builds require an Xcode account and [local signing settings](docs/Development.md#sign-for-physical-devices).
+
+| Command | Fastlane equivalent after setup | What it does |
+| --- | --- | --- |
+| `./release.sh verify` | `bundle exec fastlane ios verify` | Run the solar calculation tests. |
+| `./release.sh archive` | `bundle exec fastlane ios archive` | Test, build and verify a signed archive in `DerivedData/Releases`. |
+| `./release.sh beta` | `bundle exec fastlane ios beta` | Test, archive and **upload the working tree to TestFlight**. |
+
+For a local release, check `git status` first. For [GitHub Actions](docs/Development.md#release-tags-on-github), a manual run on `main` only archives. Pushing a new release tag queues a TestFlight upload on the dedicated Mac runner. Choose one upload path per build.
+
 [Device signing, simulator captures, testing, and TestFlight releases](docs/Development.md) · [MIT license](LICENSE)
